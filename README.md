@@ -14,3 +14,6 @@ During this exercise I learned how to:
 This exercise helped me understand how local and remote repositories work together.
 ## Main branch update
 This text was added to practice rebase.
+## Feature Branch
+
+This text was added in the feature branch.
