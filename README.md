@@ -12,3 +12,5 @@ During this exercise I learned how to:
 4. Verify that the files were successfully uploaded to GitHub.
 
 This exercise helped me understand how local and remote repositories work together.
+## Main branch update
+This text was added to practice rebase.
