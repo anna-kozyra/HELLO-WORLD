@@ -1,6 +1,6 @@
 # Hello World Repository
 
-This repository was created to practise working with Git and GitHub.
+This repository was created to practise GitHub workflows.
 
 ## Learning Objectives
 
